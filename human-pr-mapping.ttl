@@ -25974,6 +25974,9 @@ PR:000041151  semapv:crossSpeciesExactMatch
 PR:000004601  semapv:crossSpeciesExactMatch
                 PR:Q00973 .
 
+PR:000000617  semapv:crossSpeciesExactMatch
+                PR:000036526 .
+
 PR:000039423  semapv:crossSpeciesExactMatch
                 PR:P41252-1 .
 

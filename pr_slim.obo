@@ -1,12 +1,12 @@
 format-version: 1.2
-data-version: pr/obophenotype/releases/2026-10-18/pr_slim.owl
+data-version: pr/obophenotype/releases/2026-12-12/pr_slim.owl
 synonymtypedef: Gene-based ""
 synonymtypedef: PRO-proteoform-ftid ""
 synonymtypedef: PRO-proteoform-std ""
 synonymtypedef: PRO-short-label ""
 synonymtypedef: Reactome-displayName ""
 ontology: pr/obophenotype/pr_slim
-property_value: owl:versionInfo "2026-10-18" xsd:string
+property_value: owl:versionInfo "2026-12-12" xsd:string
 
 [Term]
 id: CHEBI:23367
@@ -2680,6 +2680,15 @@ synonym: "SMAD7" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000000099 ! inhibitory SMAD family member protein
 
 [Term]
+id: PR:000000397
+name: TGF-beta 1 isoform 1
+namespace: protein
+def: "A TGF-beta 1 that is a translation product of some mRNA whose exon structure and start site selection renders it capable of giving rise to a protein with the amino acid sequence represented by UniProtKB:P01137-1 or a 1:1 ortholog thereof." [PRO:CNA, PRO:DAN]
+comment: Category=sequence.
+synonym: "TGFB1/iso:1" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000182 ! TGF-beta 1
+
+[Term]
 id: PR:000000432
 name: tumor necrosis factor ligand superfamily member 6 isoform FasL glycosylated form
 namespace: protein
@@ -2748,6 +2757,22 @@ is_a: PR:000037077 ! ubiquitinated protein
 intersection_of: PR:000000481 ! SMAD family member 7 isoform 1
 intersection_of: has_part MOD:01148 ! ubiquitinylated lysine
 relationship: has_part MOD:01148 ! ubiquitinylated lysine
+
+[Term]
+id: PR:000000617
+name: TGF-beta 1 isoform 1 latency associated peptide
+namespace: protein
+def: "A TGF-beta 1 isoform 1, signal peptide removed form that has had the C-terminal mature peptide removed and has been N-glycosylated mainly at either one of the two first consensus N-glycosylation sites. Example: UniProtKB:P01137-1, 30-279, Asn-82, MOD:00160." [PMID:3162913, PRO:CNA, PRO:DAN]
+comment: Category=modification.
+synonym: "LAP" RELATED []
+synonym: "latent associated peptide" RELATED []
+synonym: "TGFB1/iso:1/LAP" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000018292 ! TGF-beta 1 proteolytic cleavage product
+is_a: PR:000025454 ! TGF-beta 1 isoform 1, signal peptide removed form
+is_a: PR:000037069 ! glycoprotein
+relationship: has_part MOD:00160 ! N4-glycosyl-L-asparagine
+relationship: output_of GO:0016485 ! protein processing
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:000036526
 
 [Term]
 id: PR:000000668
@@ -14556,6 +14581,19 @@ synonym: "p15 BID" EXACT []
 is_a: PR:000002258 ! BH3-interacting domain death agonist isoform 1
 is_a: PR:000018749 ! BH3-interacting domain death agonist proteolytic cleavage product
 relationship: output_of GO:0016485 ! protein processing
+
+[Term]
+id: PR:000002555
+name: TGF-beta 1 isoform 1 unmodified form
+namespace: protein
+def: "A TGF-beta 1 isoform 1 that has not been subjected to any co- or post-translational residue modification or peptide bond cleavage." [PRO:DNx]
+comment: Category=modification.
+synonym: "TGFB1/iso:1/UnMod" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: lacks_part PR:000025513 ! modified amino-acid residue
+disjoint_from: PR:000018264 ! proteolytic cleavage product
+relationship: lacks_part PR:000025513 ! modified amino-acid residue
 
 [Term]
 id: PR:000002666
@@ -129292,6 +129330,19 @@ intersection_of: output_of GO:0016485 ! protein processing
 relationship: output_of GO:0016485 ! protein processing
 
 [Term]
+id: PR:000025454
+name: TGF-beta 1 isoform 1, signal peptide removed form
+namespace: protein
+def: "A TGF-beta 1 isoform 1 that has had the signal peptide removed." [PRO:DAN]
+comment: Category=modification.
+synonym: "TGFB1/iso:1/SigPep-" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:000018291 ! TGF-beta 1, signal peptide removed form
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: lacks_part SO:0000418 ! signal_peptide
+relationship: lacks_part SO:0000418 ! signal_peptide
+
+[Term]
 id: PR:000025455
 name: CD2 molecule proteolytic cleavage product
 namespace: protein
@@ -145564,6 +145615,22 @@ intersection_of: PR:000029585 ! lamina-associated polypeptide 2
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:106920 ! Tmpo (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:000036526
+name: TGF-beta 1 isoform 1 latency associated peptide (human)
+namespace: protein
+def: "A TGF-beta 1 isoform 1 latency associated peptide in human. UniProtKB:P01137-1, 30-279, Asn-82, MOD:00160." [PMID:17015622, PMID:3162913, PRO:CNA, PRO:DAN]
+comment: Category=organism-modification.
+synonym: "hTGFB1/iso:1/LAP" EXACT PRO-short-label [PRO:DNx]
+synonym: "UniProtKB:P01137-1, 30-279, Asn-82, MOD:00160" EXACT PRO-proteoform-std [PRO:DNx]
+is_a: PR:000000617 ! TGF-beta 1 isoform 1 latency associated peptide
+is_a: PR:000049430 ! transforming growth factor beta-1, signal peptide removed form (human)
+is_a: PR:P01137-1 ! transforming growth factor beta-1 isoform 1 (human)
+intersection_of: PR:000000617 ! TGF-beta 1 isoform 1 latency associated peptide
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: has_part MOD:00160 ! N4-glycosyl-L-asparagine
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
 id: PR:000036559
@@ -236268,6 +236335,20 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:P01137-1
+name: transforming growth factor beta-1 isoform 1 (human)
+namespace: protein
+def: "A TGF-beta 1 isoform 1 that is encoded in the genome of human." [PRO:CNA]
+comment: Category=organism-sequence.
+synonym: "hTGFB1/iso:1" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:P01137-1
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:P01137 ! transforming growth factor beta-1 (human)
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:P01138
 name: beta-nerve growth factor (human)
 namespace: protein
@@ -239830,6 +239911,20 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000000182 ! TGF-beta 1
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:98725 ! Tgfb1 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:P04202-1
+name: transforming growth factor beta-1 isoform 1 (mouse)
+namespace: protein
+def: "A TGF-beta 1 isoform 1 that is encoded in the genome of mouse." [PRO:CNA]
+comment: Category=organism-sequence.
+synonym: "mTGFB1/iso:1" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:P04202-1
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:P04202 ! transforming growth factor beta-1 proprotein (mouse)
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
