@@ -45261,6 +45261,9 @@ PR:000011450  semapv:crossSpeciesExactMatch
 PR:000031814  semapv:crossSpeciesExactMatch
                 PR:Q5T9C2 .
 
+PR:000005738  semapv:crossSpeciesExactMatch
+                PR:Q9UBF2 .
+
 PR:000009722  semapv:crossSpeciesExactMatch
                 PR:Q6JVE6 .
 
