@@ -1,12 +1,12 @@
 format-version: 1.2
-data-version: pr/obophenotype/releases/2026-12-12/pr_slim.owl
+data-version: pr/obophenotype/releases/2026-12-15/pr_slim.owl
 synonymtypedef: Gene-based ""
 synonymtypedef: PRO-proteoform-ftid ""
 synonymtypedef: PRO-proteoform-std ""
 synonymtypedef: PRO-short-label ""
 synonymtypedef: Reactome-displayName ""
 ontology: pr/obophenotype/pr_slim
-property_value: owl:versionInfo "2026-12-12" xsd:string
+property_value: owl:versionInfo "2026-12-15" xsd:string
 
 [Term]
 id: CHEBI:23367
@@ -32250,6 +32250,18 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:O14579
 
 [Term]
+id: PR:000005738
+name: coatomer subunit gamma-2
+namespace: protein
+def: "A coatomer subunit gamma that is a translation product of the human COPG2 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "COPG2" EXACT PRO-short-label [PRO:DNx]
+synonym: "gamma-2-coat protein" EXACT []
+synonym: "gamma-2-COP" EXACT []
+is_a: PR:000049987 ! coatomer subunit gamma
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9UBF2
+
+[Term]
 id: PR:000005739
 name: COP9 signalosome complex subunit 2
 namespace: protein
@@ -43633,6 +43645,21 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q6P4F2
 
 [Term]
+id: PR:000007452
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial
+namespace: protein
+def: "A protein that is a translation product of the human FDXR gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "adrenodoxin reductase" EXACT []
+synonym: "ADXR" RELATED Gene-based []
+synonym: "AR" RELATED []
+synonym: "FDXR" EXACT PRO-short-label [PRO:DNx]
+synonym: "ferredoxin reductase" EXACT []
+synonym: "ferredoxin--NADP(+) reductase" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P22570
+
+[Term]
 id: PR:000007457
 name: flap endonuclease 1
 namespace: protein
@@ -44864,6 +44891,20 @@ synonym: "protein-psicosamine 3-kinase FN3K" EXACT []
 synonym: "protein-ribulosamine 3-kinase FN3K" EXACT []
 is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9H479
+
+[Term]
+id: PR:000007583
+name: ketosamine-3-kinase
+namespace: protein
+def: "A protein that is a translation product of the human FN3KRP gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "FN3K-related protein" EXACT []
+synonym: "FN3K-RP" EXACT []
+synonym: "FN3KRP" EXACT PRO-short-label [PRO:DNx]
+synonym: "fructosamine-3-kinase-related protein" EXACT []
+synonym: "protein-psicosamine 3-kinase FN3KRP" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9HA64
 
 [Term]
 id: PR:000007584
@@ -49126,6 +49167,21 @@ synonym: "GSHPx-P" EXACT []
 synonym: "plasma glutathione peroxidase" EXACT []
 is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P22352
+
+[Term]
+id: PR:000008213
+name: phospholipid hydroperoxide glutathione peroxidase GPX4
+namespace: protein
+def: "A protein that is a translation product of the human GPX4 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "glutathione peroxidase 4" BROAD [PRO:DNx]
+synonym: "GPx-4" BROAD [PRO:DNx]
+synonym: "GPX4" EXACT PRO-short-label [PRO:DNx]
+synonym: "GSHPx-4" BROAD [PRO:DNx]
+synonym: "PHGPx" EXACT []
+synonym: "phospholipid hydroperoxide glutathione peroxidase" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P36969
 
 [Term]
 id: PR:000008214
@@ -54084,6 +54140,19 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P01859
 
 [Term]
+id: PR:000008961
+name: immunoglobulin heavy constant gamma 3
+namespace: protein
+def: "A protein that is a translation product of the human IGHG3 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "HDC" RELATED []
+synonym: "heavy chain disease protein" EXACT []
+synonym: "Ig gamma-3 chain C region" EXACT []
+synonym: "IGHG3" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P01860
+
+[Term]
 id: PR:000008962
 name: immunoglobulin heavy constant gamma 4
 namespace: protein
@@ -55867,6 +55936,16 @@ comment: Category=gene.
 synonym: "IVD" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P26440
+
+[Term]
+id: PR:000009167
+name: involucrin
+namespace: protein
+def: "A protein that is a translation product of the human IVL gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "IVL" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:P07476
 
 [Term]
 id: PR:000009171
@@ -65872,6 +65951,19 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q8IZQ8
 
 [Term]
+id: PR:000010876
+name: myoferlin
+namespace: protein
+def: "A protein that is a translation product of the human MYOF gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "Fer-1-like protein 3" EXACT []
+synonym: "FER1L3" RELATED Gene-based []
+synonym: "KIAA1207" RELATED Gene-based []
+synonym: "MYOF" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9NZM1
+
+[Term]
 id: PR:000010877
 name: myogenin
 namespace: protein
@@ -67953,6 +68045,26 @@ synonym: "OK/SW-cl.76" RELATED Gene-based []
 synonym: "OK/SW-cl.78" RELATED Gene-based []
 synonym: "PEachy" EXACT []
 is_a: PR:000000001 ! protein
+
+[Term]
+id: PR:000011221
+name: protein NipSnap homolog 3A
+namespace: protein
+def: "A protein that is a translation product of the human NIPSNAP3A gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "HSPC299" RELATED Gene-based []
+synonym: "NipSnap-related protein" EXACT []
+synonym: "NIPSNAP3A" EXACT PRO-short-label [PRO:DNx]
+synonym: "NipSnap3A" EXACT []
+synonym: "Nipsnap3b" RELATED Gene-based []
+synonym: "NIPSNAP4" RELATED Gene-based []
+synonym: "NipSnap4" EXACT []
+synonym: "protein NipSnap 3A" EXACT []
+synonym: "protein NipSnap homolog 4" EXACT []
+synonym: "target for Salmonella secreted protein C" EXACT []
+synonym: "TassC" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9UFN0
 
 [Term]
 id: PR:000011222
@@ -96789,6 +96901,25 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q14C87
 
 [Term]
+id: PR:000016417
+name: transmembrane protein 173
+namespace: protein
+def: "A protein that is a translation product of the human STING1 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "endoplasmic reticulum interferon stimulator" EXACT []
+synonym: "ERIS" RELATED Gene-based []
+synonym: "mediator of IRF3 activation" EXACT []
+synonym: "MITA" RELATED Gene-based []
+synonym: "MMITA" EXACT []
+synonym: "Mpys" RELATED Gene-based []
+synonym: "stimulator of interferon genes protein" EXACT []
+synonym: "STING" RELATED Gene-based []
+synonym: "STING1" EXACT PRO-short-label [PRO:DNx]
+synonym: "TMEM173" RELATED Gene-based []
+xref: IUPHARobj:2902
+is_a: PR:000000001 ! protein
+
+[Term]
 id: PR:000016428
 name: trimeric intracellular cation channel type B
 namespace: protein
@@ -115235,6 +115366,18 @@ comment: Category=modification.
 synonym: "FDX1/TransPep-" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000007450 ! adrenodoxin, mitochondrial
 intersection_of: PR:000007450 ! adrenodoxin, mitochondrial
+intersection_of: lacks_part SO:0000725 ! transit_peptide
+relationship: lacks_part SO:0000725 ! transit_peptide
+
+[Term]
+id: PR:000019870
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form
+namespace: protein
+def: "An NADPH:adrenodoxin oxidoreductase, mitochondrial that has had the transit peptide removed." [PRO:DNx]
+comment: Category=modification.
+synonym: "FDXR/TransPep-" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
 intersection_of: lacks_part SO:0000725 ! transit_peptide
 relationship: lacks_part SO:0000725 ! transit_peptide
 
@@ -133927,6 +134070,19 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q6ICB0
 
 [Term]
+id: PR:000029410
+name: dehydrogenase/reductase SDR family member 1
+namespace: protein
+def: "A protein that is a translation product of the human DHRS1 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "DHRS1" EXACT PRO-short-label [PRO:DNx]
+synonym: "protein SDR19C1" EXACT []
+synonym: "SDR19C1" RELATED Gene-based []
+synonym: "short chain dehydrogenase/reductase family 19C member 1" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q96LJ7
+
+[Term]
 id: PR:000029414
 name: ATP-dependent RNA helicase DHX33
 namespace: protein
@@ -136749,6 +136905,20 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q96NA8
 
 [Term]
+id: PR:000030287
+name: plasminogen receptor (KT)
+namespace: protein
+def: "A protein that is a translation product of the human PLGRKT gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "AD025" RELATED Gene-based []
+synonym: "C9orf46" RELATED Gene-based []
+synonym: "MDS030" RELATED Gene-based []
+synonym: "Plg-R(KT)" EXACT []
+synonym: "PLGRKT" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9HBL7
+
+[Term]
 id: PR:000030295
 name: tetratricopeptide repeat protein 36
 namespace: protein
@@ -137485,6 +137655,19 @@ synonym: "CEGF3" RELATED Gene-based []
 synonym: "SCUBE3" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q8IX30
+
+[Term]
+id: PR:000030585
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial
+namespace: protein
+def: "A protein that is a translation product of the human IBA57 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "C1orf69" RELATED Gene-based []
+synonym: "IBA57" EXACT PRO-short-label [PRO:DNx]
+synonym: "iron-sulfur cluster assembly factor homolog" EXACT []
+synonym: "putative transferase CAF17, mitochondrial" EXACT []
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q5T440
 
 [Term]
 id: PR:000030586
@@ -159848,6 +160031,23 @@ relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: lacks_part SO:0000725 ! transit_peptide
 
 [Term]
+id: PR:000047395
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form (human)
+namespace: protein
+def: "An NADPH:adrenodoxin oxidoreductase, mitochondrial (human) that has had the transit peptide removed. UniProtKB:P22570, 33-491." [PRO:DNx, Reactome:R-HSA-2395499]
+comment: Category=organism-modification.
+synonym: "hFDXR/TransPep-" EXACT PRO-short-label [PRO:DNx]
+synonym: "PRO_0000019420" EXACT PRO-proteoform-ftid [PRO:DNx]
+synonym: "UniProtKB:P22570, 33-491" EXACT PRO-proteoform-std [PRO:DNx]
+xref: Reactome:R-HSA-2395499 "PR:000047395 located_in GO:0005759"
+is_a: PR:000019870 ! NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form
+is_a: PR:P22570 ! NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+intersection_of: PR:P22570 ! NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+intersection_of: lacks_part SO:0000725 ! transit_peptide
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: lacks_part SO:0000725 ! transit_peptide
+
+[Term]
 id: PR:000047397
 name: fibrinogen alpha chain, signal peptide removed form (human)
 namespace: protein
@@ -178528,6 +178728,17 @@ xref: IUPHARfam:26
 is_a: PR:000030038 ! glutamate G-protein coupled receptor
 
 [Term]
+id: PR:000049987
+name: coatomer subunit gamma
+namespace: protein
+def: "A protein that is a translation product of the human COPG1 or COPG2 genes, 1:1 orthologs thereof, or a semi-ortholog thereof." [PRO:DAN]
+comment: Category=family.
+synonym: "COPG" EXACT PRO-short-label [PRO:DNx]
+synonym: "gamma-coat protein" EXACT []
+synonym: "gamma-COP" EXACT []
+is_a: PR:000000001 ! protein
+
+[Term]
 id: PR:000049988
 name: cytochrome P450 11B
 namespace: protein
@@ -180953,6 +181164,18 @@ is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q6UXH0
 
 [Term]
+id: PR:000059893
+name: D-glutamate cyclase, mitochondrial
+namespace: protein
+def: "A protein that is a translation product of the human DGLUCY gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "C14orf159" RELATED Gene-based [UniProtKB:Q7Z3D6]
+synonym: "DGLUCY" EXACT PRO-short-label [PRO:DNx]
+synonym: "UNQ2439/PRO5000" RELATED Gene-based [UniProtKB:Q7Z3D6]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q7Z3D6
+
+[Term]
 id: PR:000059900
 name: ciliogenesis-associated TTC17-interacting protein
 namespace: protein
@@ -181579,6 +181802,18 @@ comment: Category=gene.
 synonym: "C19orf12" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000000001 ! protein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9NSK7
+
+[Term]
+id: PR:000060115
+name: CXXC motif containing zinc binding protein
+namespace: protein
+def: "A protein that is a translation product of the human CZIB gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "C1orf123" RELATED Gene-based [UniProtKB:Q9NWV4]
+synonym: "CZIB" EXACT PRO-short-label [PRO:DNx]
+synonym: "UPF0587 protein C1orf123" EXACT [UniProtKB:Q9NWV4]
+is_a: PR:000000001 ! protein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9NWV4
 
 [Term]
 id: PR:000060130
@@ -203647,6 +203882,25 @@ intersection_of: in_taxon NCBITaxon:9031 ! Gallus gallus
 relationship: in_taxon NCBITaxon:9031 ! Gallus gallus
 
 [Term]
+id: PR:E1C7U0
+name: stimulator of interferon genes protein (chicken)
+namespace: protein
+def: "A transmembrane protein 173 that is encoded in the genome of chicken." [PRO:DNx]
+comment: Category=organism-gene.
+synonym: "chick-STING1" EXACT PRO-short-label [PRO:DNx]
+synonym: "STING" RELATED Gene-based [UniProtKB:E1C7U0]
+synonym: "STING1" RELATED Gene-based [UniProtKB:E1C7U0]
+synonym: "TMEM173" RELATED Gene-based [UniProtKB:E1C7U0]
+synonym: "transmembrane protein 173 (chicken)" EXACT [UniProtKB:E1C7U0]
+xref: UniProtKB:E1C7U0
+is_a: PR:000016417 ! transmembrane protein 173
+is_a: PR:000029063 ! Gallus gallus protein
+intersection_of: PR:000016417 ! transmembrane protein 173
+intersection_of: in_taxon NCBITaxon:9031 ! Gallus gallus
+relationship: has_gene_template http://www.ncbi.nlm.nih.gov/gene/768990 ! STING1 (chicken)
+relationship: in_taxon NCBITaxon:9031 ! Gallus gallus
+
+[Term]
 id: PR:E1C861
 name: uncharacterized protein, MSRB1 translation product (chicken)
 namespace: protein
@@ -223810,6 +224064,26 @@ relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:120229
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:O70325
+name: phospholipid hydroperoxide glutathione peroxidase GPX4 (mouse)
+namespace: protein
+def: "A phospholipid hydroperoxide glutathione peroxidase GPX4 that is encoded in the genome of mouse." [OMA:O70325, PRO:DAN]
+comment: Category=organism-gene.
+synonym: "glutathione peroxidase 4 (mouse)" EXACT [UniProtKB:O70325]
+synonym: "GPx-4 (mouse)" EXACT [UniProtKB:O70325]
+synonym: "Gpx4" RELATED Gene-based [UniProtKB:O70325]
+synonym: "GSHPx-4 (mouse)" EXACT [UniProtKB:O70325]
+synonym: "mGPX4" EXACT PRO-short-label [PRO:DNx]
+synonym: "PHGPx (mouse)" EXACT [UniProtKB:O70325]
+xref: UniProtKB:O70325
+is_a: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:104767 ! Gpx4 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: PR:O70326
 name: gremlin-1 (mouse)
 namespace: protein
@@ -237572,6 +237846,25 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:P01860
+name: immunoglobulin heavy constant gamma 3 (human)
+namespace: protein
+def: "An immunoglobulin heavy constant gamma 3 that is encoded in the genome of human." [PRO:DNx, UniProtKB:P01860]
+comment: Category=organism-gene.
+synonym: "HDC (human)" BROAD [UniProtKB:P01860]
+synonym: "heavy chain disease protein (human)" EXACT [UniProtKB:P01860]
+synonym: "hIGHG3" EXACT PRO-short-label [PRO:DNx]
+synonym: "Ig gamma-3 chain C region (human)" EXACT [UniProtKB:P01860]
+synonym: "IGHG3" RELATED Gene-based [UniProtKB:P01860]
+xref: Reactome:R-HSA-1478810 "PR:P01860 located_in GO:0005576"
+xref: UniProtKB:P01860
+is_a: PR:000008961 ! immunoglobulin heavy constant gamma 3
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000008961 ! immunoglobulin heavy constant gamma 3
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:P01861
 name: immunoglobulin heavy constant gamma 4 (human)
 namespace: protein
@@ -244396,6 +244689,23 @@ xref: UniProtKB:P07451
 is_a: PR:000004919 ! carbonic anhydrase 3
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000004919 ! carbonic anhydrase 3
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:P07476
+name: involucrin (human)
+namespace: protein
+def: "An involucrin that is encoded in the genome of human." [PRO:DNx, UniProtKB:P07476]
+comment: Category=organism-gene.
+synonym: "hIVL" EXACT PRO-short-label [PRO:DNx]
+synonym: "IVL" RELATED Gene-based [UniProtKB:P07476]
+xref: Reactome:R-HSA-6810837 "PR:P07476 located_in GO:0005829"
+xref: Reactome:R-HSA-8847720 "PR:P07476 located_in GO:0001533"
+xref: UniProtKB:P07476
+is_a: PR:000009167 ! involucrin
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000009167 ! involucrin
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
@@ -268679,6 +268989,26 @@ intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:P22570
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+namespace: protein
+def: "An NADPH:adrenodoxin oxidoreductase, mitochondrial that is encoded in the genome of human." [PRO:DNx, UniProtKB:P22570]
+comment: Category=organism-gene.
+synonym: "adrenodoxin reductase (human)" EXACT [UniProtKB:P22570]
+synonym: "ADXR" RELATED Gene-based [UniProtKB:P22570]
+synonym: "AR (human)" BROAD [UniProtKB:P22570]
+synonym: "FDXR" RELATED Gene-based [UniProtKB:P22570]
+synonym: "ferredoxin reductase (human)" EXACT [UniProtKB:P22570]
+synonym: "ferredoxin--NADP(+) reductase (human)" EXACT [UniProtKB:P22570]
+synonym: "hFDXR" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:P22570
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:P22605
 name: retinoic acid receptor beta (mouse)
 namespace: protein
@@ -284420,6 +284750,26 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:P36969
+name: phospholipid hydroperoxide glutathione peroxidase GPX4 (human)
+namespace: protein
+def: "A phospholipid hydroperoxide glutathione peroxidase GPX4 that is encoded in the genome of human." [PRO:DNx, UniProtKB:P36969]
+comment: Category=organism-gene.
+synonym: "glutathione peroxidase 4 (human)" EXACT [UniProtKB:P36969]
+synonym: "GPx-4 (human)" EXACT [UniProtKB:P36969]
+synonym: "GPX4" RELATED Gene-based [UniProtKB:P36969]
+synonym: "GSHPx-4 (human)" EXACT [UniProtKB:P36969]
+synonym: "hGPX4" EXACT PRO-short-label [PRO:DNx]
+synonym: "PHGPx (human)" EXACT [UniProtKB:P36969]
+xref: Reactome:R-HSA-2142826 "PR:P36969 located_in GO:0005829"
+xref: UniProtKB:P36969
+is_a: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:P36980
 name: complement factor H-related protein 2 (human)
 namespace: protein
@@ -293581,6 +293931,22 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000004430 ! transcription factor ATOH1
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:104654 ! Atoh1 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:P48997
+name: involucrin (mouse)
+namespace: protein
+def: "An involucrin that is encoded in the genome of mouse." [OMA:P48997, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Ivl" RELATED Gene-based [UniProtKB:P48997]
+synonym: "mIVL" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:P48997
+is_a: PR:000009167 ! involucrin
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000009167 ! involucrin
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:96626 ! Ivl (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -344834,6 +345200,33 @@ relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:191796
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:Q3TBT3
+name: stimulator of interferon genes protein (mouse)
+namespace: protein
+def: "A transmembrane protein 173 that is encoded in the genome of mouse." [OMA:Q3TBT3, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "endoplasmic reticulum interferon stimulator (mouse)" EXACT [UniProtKB:Q3TBT3]
+synonym: "Eris" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "ERIS (mouse)" EXACT [UniProtKB:Q3TBT3]
+synonym: "mediator of IRF3 activation (mouse)" EXACT [UniProtKB:Q3TBT3]
+synonym: "Mita" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "MMITA (mouse)" EXACT [UniProtKB:Q3TBT3]
+synonym: "Mpys" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "mSTING" EXACT [UniProtKB:Q3TBT3]
+synonym: "mSTING1" EXACT PRO-short-label [PRO:DNx]
+synonym: "Sting" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "Sting1" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "Tmem173" RELATED Gene-based [UniProtKB:Q3TBT3]
+synonym: "transmembrane protein 173 (mouse)" EXACT [UniProtKB:Q3TBT3]
+xref: UniProtKB:Q3TBT3
+is_a: PR:000016417 ! transmembrane protein 173
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000016417 ! transmembrane protein 173
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1919762 ! Sting1 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: PR:Q3TBW2
 name: large ribosomal subunit protein uL10m (mouse)
 namespace: protein
@@ -354727,6 +355120,23 @@ xref: UniProtKB:Q5T2W1
 is_a: PR:000012528 ! Na(+)/H(+) exchange regulatory cofactor NHE-RF3
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000012528 ! Na(+)/H(+) exchange regulatory cofactor NHE-RF3
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:Q5T440
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial (human)
+namespace: protein
+def: "An iron-sulfur cluster assembly factor IBA57, mitochondrial that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q5T440]
+comment: Category=organism-gene.
+synonym: "C1orf69" RELATED Gene-based [UniProtKB:Q5T440]
+synonym: "hIBA57" EXACT PRO-short-label [PRO:DNx]
+synonym: "IBA57" RELATED Gene-based [UniProtKB:Q5T440]
+synonym: "iron-sulfur cluster assembly factor homolog (human)" EXACT [UniProtKB:Q5T440]
+xref: UniProtKB:Q5T440
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
@@ -365343,6 +365753,26 @@ relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:104769
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:Q61578
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial (mouse)
+namespace: protein
+def: "An NADPH:adrenodoxin oxidoreductase, mitochondrial that is encoded in the genome of mouse." [OMA:Q61578, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "adrenodoxin reductase (mouse)" EXACT [UniProtKB:Q61578]
+synonym: "AR (mouse)" BROAD [UniProtKB:Q61578]
+synonym: "Fdxr" RELATED Gene-based [UniProtKB:Q61578]
+synonym: "ferredoxin reductase (mouse)" EXACT [UniProtKB:Q61578]
+synonym: "ferredoxin--NADP(+) reductase (mouse)" EXACT [UniProtKB:Q61578]
+synonym: "mFDXR" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:Q61578
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:104724 ! Fdxr (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: PR:Q61581
 name: insulin-like growth factor-binding protein 7 (mouse)
 namespace: protein
@@ -371460,6 +371890,25 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000011255 ! neuroligin-2
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:2681835 ! Nlgn2 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q69ZN7
+name: myoferlin (mouse)
+namespace: protein
+def: "A myoferlin that is encoded in the genome of mouse." [OMA:Q69ZN7, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Fer-1-like protein 3 (mouse)" EXACT [UniProtKB:Q69ZN7]
+synonym: "Fer1l3" RELATED Gene-based [UniProtKB:Q69ZN7]
+synonym: "Kiaa1207" RELATED Gene-based [UniProtKB:Q69ZN7]
+synonym: "mMYOF" EXACT PRO-short-label [PRO:DNx]
+synonym: "Myof" RELATED Gene-based [UniProtKB:Q69ZN7]
+xref: UniProtKB:Q69ZN7
+is_a: PR:000010876 ! myoferlin
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000010876 ! myoferlin
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1919192 ! Myof (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -383871,6 +384320,23 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q7Z3D6
+name: D-glutamate cyclase, mitochondrial (human)
+namespace: protein
+def: "A D-glutamate cyclase, mitochondrial that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q7Z3D6]
+comment: Category=organism-gene.
+synonym: "C14orf159" RELATED Gene-based [UniProtKB:Q7Z3D6]
+synonym: "DGLUCY" RELATED Gene-based [UniProtKB:Q7Z3D6]
+synonym: "hDGLUCY" EXACT PRO-short-label [PRO:DNx]
+synonym: "UNQ2439/PRO5000" RELATED Gene-based [UniProtKB:Q7Z3D6]
+xref: UniProtKB:Q7Z3D6
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q7Z3G6
 name: prickle-like protein 2 (human)
 namespace: protein
@@ -390042,6 +390508,33 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q86WV6
+name: stimulator of interferon genes protein (human)
+namespace: protein
+def: "A transmembrane protein 173 that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q86WV6]
+comment: Category=organism-gene.
+synonym: "endoplasmic reticulum interferon stimulator (human)" EXACT [UniProtKB:Q86WV6]
+synonym: "ERIS" RELATED Gene-based [UniProtKB:Q86WV6]
+synonym: "hMITA" EXACT [UniProtKB:Q86WV6]
+synonym: "hSTING" EXACT [UniProtKB:Q86WV6]
+synonym: "hSTING1" EXACT PRO-short-label [PRO:DNx]
+synonym: "mediator of IRF3 activation (human)" EXACT [UniProtKB:Q86WV6]
+synonym: "MITA" RELATED Gene-based [UniProtKB:Q86WV6]
+synonym: "STING" RELATED Gene-based [UniProtKB:Q86WV6]
+synonym: "STING1" RELATED Gene-based [UniProtKB:Q86WV6]
+synonym: "TMEM173" RELATED Gene-based [UniProtKB:Q86WV6]
+synonym: "transmembrane protein 173 (human)" EXACT [UniProtKB:Q86WV6]
+xref: Reactome:R-HSA-1834940 "PR:Q86WV6 located_in GO:0005789"
+xref: Reactome:R-HSA-6804798 "PR:Q86WV6 located_in GO:0030667"
+xref: Reactome:R-HSA-6804815 "PR:Q86WV6 located_in GO:0005886"
+xref: UniProtKB:Q86WV6
+is_a: PR:000016417 ! transmembrane protein 173
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000016417 ! transmembrane protein 173
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q86X29
 name: lipolysis-stimulated lipoprotein receptor (human)
 namespace: protein
@@ -392490,6 +392983,22 @@ relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:214088
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:Q8BH86
+name: D-glutamate cyclase, mitochondrial (mouse)
+namespace: protein
+def: "A D-glutamate cyclase, mitochondrial that is encoded in the genome of mouse." [OMA:Q8BH86, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Dglucy" RELATED Gene-based [UniProtKB:Q8BH86]
+synonym: "mDGLUCY" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:Q8BH86
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:2444813 ! Dglucy (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: PR:Q8BH95
 name: enoyl-CoA hydratase, mitochondrial (mouse)
 namespace: protein
@@ -392696,6 +393205,23 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000011421 ! nardilysin
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1201386 ! Nrdc (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q8BHG2
+name: CXXC motif containing zinc binding protein (mouse)
+namespace: protein
+def: "A CXXC motif containing zinc binding protein that is encoded in the genome of mouse." [OMA:Q8BHG2, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Czib" RELATED Gene-based [UniProtKB:Q8BHG2]
+synonym: "mCZIB" EXACT PRO-short-label [PRO:DNx]
+synonym: "UPF0587 protein C1orf123 homolog (mouse)" EXACT [UniProtKB:Q8BHG2]
+xref: UniProtKB:Q8BHG2
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1921348 ! Czib (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -399709,6 +400235,23 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000012956 ! podocalyxin-like protein 2
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:2442488 ! Podxl2 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q8CAK1
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial (mouse)
+namespace: protein
+def: "An iron-sulfur cluster assembly factor IBA57, mitochondrial that is encoded in the genome of mouse." [OMA:Q8CAK1, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Iba57" RELATED Gene-based [UniProtKB:Q8CAK1]
+synonym: "iron-sulfur cluster assembly factor homolog (mouse)" EXACT [UniProtKB:Q8CAK1]
+synonym: "mIBA57" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:Q8CAK1
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:3041174 ! Iba57 (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -406779,6 +407322,26 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000010468 ! ER membrane protein complex subunit 5
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:2384305 ! Mmgt1 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q8K274
+name: ketosamine-3-kinase (mouse)
+namespace: protein
+def: "A ketosamine-3-kinase that is encoded in the genome of mouse." [OMA:Q8K274, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "FN3K-related protein (mouse)" EXACT [UniProtKB:Q8K274]
+synonym: "FN3K-RP (mouse)" EXACT [UniProtKB:Q8K274]
+synonym: "Fn3krp" RELATED Gene-based [UniProtKB:Q8K274]
+synonym: "fructosamine-3-kinase-related protein (mouse)" EXACT [UniProtKB:Q8K274]
+synonym: "mFN3KRP" EXACT PRO-short-label [PRO:DNx]
+synonym: "protein-psicosamine 3-kinase FN3KRP (mouse)" EXACT [UniProtKB:Q8K274]
+xref: UniProtKB:Q8K274
+is_a: PR:000007583 ! ketosamine-3-kinase
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000007583 ! ketosamine-3-kinase
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:2679256 ! Fn3krp (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -439057,6 +439620,24 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q96LJ7
+name: dehydrogenase/reductase SDR family member 1 (human)
+namespace: protein
+def: "A dehydrogenase/reductase SDR family member 1 that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q96LJ7]
+comment: Category=organism-gene.
+synonym: "DHRS1" RELATED Gene-based [UniProtKB:Q96LJ7]
+synonym: "hDHRS1" EXACT PRO-short-label [PRO:DNx]
+synonym: "protein SDR19C1 (human)" EXACT [UniProtKB:Q96LJ7]
+synonym: "SDR19C1" RELATED Gene-based [UniProtKB:Q96LJ7]
+synonym: "short chain dehydrogenase/reductase family 19C member 1 (human)" EXACT [UniProtKB:Q96LJ7]
+xref: UniProtKB:Q96LJ7
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q96LL9
 name: DnaJ homolog subfamily C member 30, mitochondrial (human)
 namespace: protein
@@ -445280,6 +445861,25 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000009123 ! T-cell immunomodulatory protein
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:106419 ! Itfg1 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q99L04
+name: dehydrogenase/reductase SDR family member 1 (mouse)
+namespace: protein
+def: "A dehydrogenase/reductase SDR family member 1 that is encoded in the genome of mouse." [OMA:Q99L04, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "D14ertd484e" RELATED Gene-based [UniProtKB:Q99L04]
+synonym: "Dhrs1" RELATED Gene-based [UniProtKB:Q99L04]
+synonym: "mDHRS1" EXACT PRO-short-label [PRO:DNx]
+synonym: "protein SDR19C1 (mouse)" EXACT [UniProtKB:Q99L04]
+synonym: "short chain dehydrogenase/reductase family 19C member 1 (mouse)" EXACT [UniProtKB:Q99L04]
+xref: UniProtKB:Q99L04
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1196314 ! Dhrs1 (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -453367,6 +453967,27 @@ relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:361532
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: PR:Q9CQE1
+name: protein NipSnap homolog 3B (mouse)
+namespace: protein
+def: "A protein NipSnap homolog 3A that is encoded in the genome of mouse." [OMA:Q9CQE1, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "mNIPSNAP3A" EXACT PRO-short-label [PRO:DNx]
+synonym: "NipSnap-related protein (mouse)" EXACT [UniProtKB:Q9CQE1]
+synonym: "Nipsnap3a" RELATED Gene-based [UniProtKB:Q9CQE1]
+synonym: "NipSnap3A (mouse)" EXACT [UniProtKB:Q9CQE1]
+synonym: "Nipsnap3b" RELATED Gene-based [UniProtKB:Q9CQE1]
+synonym: "NipSnap3B (mouse)" EXACT [UniProtKB:Q9CQE1]
+synonym: "protein NipSnap homolog 3A (mouse)" EXACT [UniProtKB:Q9CQE1]
+xref: UniProtKB:Q9CQE1
+is_a: PR:000011221 ! protein NipSnap homolog 3A
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000011221 ! protein NipSnap homolog 3A
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1913786 ! Nipsnap3b (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: PR:Q9CQE5
 name: regulator of G-protein signaling 10 (mouse)
 namespace: protein
@@ -459231,6 +459852,23 @@ is_a: PR:000030218 ! calaxin
 intersection_of: PR:000030218 ! calaxin
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1914043 ! Clxn (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q9D3P8
+name: plasminogen receptor (KT) (mouse)
+namespace: protein
+def: "A plasminogen receptor (KT) that is encoded in the genome of mouse." [OMA:Q9D3P8, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "mPLGRKT" EXACT PRO-short-label [PRO:DNx]
+synonym: "Plg-R(KT) (mouse)" EXACT [UniProtKB:Q9D3P8]
+synonym: "Plgrkt" RELATED Gene-based [UniProtKB:Q9D3P8]
+xref: UniProtKB:Q9D3P8
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000030287 ! plasminogen receptor (KT)
+intersection_of: PR:000030287 ! plasminogen receptor (KT)
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1915009 ! Plgrkt (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -472484,6 +473122,27 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q9HA64
+name: ketosamine-3-kinase (human)
+namespace: protein
+def: "A ketosamine-3-kinase that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9HA64]
+comment: Category=organism-gene.
+synonym: "FN3K-related protein (human)" EXACT [UniProtKB:Q9HA64]
+synonym: "FN3K-RP (human)" EXACT [UniProtKB:Q9HA64]
+synonym: "FN3KRP" RELATED Gene-based [UniProtKB:Q9HA64]
+synonym: "fructosamine-3-kinase-related protein (human)" EXACT [UniProtKB:Q9HA64]
+synonym: "hFN3KRP" EXACT PRO-short-label [PRO:DNx]
+synonym: "protein-psicosamine 3-kinase FN3KRP (human)" EXACT [UniProtKB:Q9HA64]
+xref: DTO:03100604
+xref: Reactome:R-HSA-6788875 "PR:Q9HA64 located_in GO:0005829"
+xref: UniProtKB:Q9HA64
+is_a: PR:000007583 ! ketosamine-3-kinase
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000007583 ! ketosamine-3-kinase
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q9HA65
 name: TBC1 domain family member 17 (human)
 namespace: protein
@@ -473071,6 +473730,25 @@ xref: UniProtKB:Q9HBL6
 is_a: PR:000029067 ! Homo sapiens protein
 is_a: PR:000029611 ! leucine-rich repeat and transmembrane domain-containing protein 1
 intersection_of: PR:000029611 ! leucine-rich repeat and transmembrane domain-containing protein 1
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:Q9HBL7
+name: plasminogen receptor (KT) (human)
+namespace: protein
+def: "A plasminogen receptor (KT) that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9HBL7]
+comment: Category=organism-gene.
+synonym: "AD025" RELATED Gene-based [UniProtKB:Q9HBL7]
+synonym: "C9orf46" RELATED Gene-based [UniProtKB:Q9HBL7]
+synonym: "hPLGRKT" EXACT PRO-short-label [PRO:DNx]
+synonym: "MDS030" RELATED Gene-based [UniProtKB:Q9HBL7]
+synonym: "Plg-R(KT) (human)" EXACT [UniProtKB:Q9HBL7]
+synonym: "PLGRKT" RELATED Gene-based [UniProtKB:Q9HBL7]
+xref: UniProtKB:Q9HBL7
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000030287 ! plasminogen receptor (KT)
+intersection_of: PR:000030287 ! plasminogen receptor (KT)
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
@@ -482897,6 +483575,23 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q9NWV4
+name: CXXC motif containing zinc binding protein (human)
+namespace: protein
+def: "A CXXC motif containing zinc binding protein that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9NWV4]
+comment: Category=organism-gene.
+synonym: "C1orf123" RELATED Gene-based [UniProtKB:Q9NWV4]
+synonym: "CZIB" RELATED Gene-based [UniProtKB:Q9NWV4]
+synonym: "hCZIB" EXACT PRO-short-label [PRO:DNx]
+synonym: "UPF0587 protein C1orf123 (human)" EXACT [UniProtKB:Q9NWV4]
+xref: UniProtKB:Q9NWV4
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q9NWV8
 name: BRISC and BRCA1-A complex member 1 (human)
 namespace: protein
@@ -484397,6 +485092,24 @@ xref: UniProtKB:Q9NZL9
 is_a: PR:000010203 ! methionine adenosyltransferase 2 subunit beta
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000010203 ! methionine adenosyltransferase 2 subunit beta
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:Q9NZM1
+name: myoferlin (human)
+namespace: protein
+def: "A myoferlin that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9NZM1]
+comment: Category=organism-gene.
+synonym: "Fer-1-like protein 3 (human)" EXACT [UniProtKB:Q9NZM1]
+synonym: "FER1L3" RELATED Gene-based [UniProtKB:Q9NZM1]
+synonym: "hMYOF" EXACT PRO-short-label [PRO:DNx]
+synonym: "KIAA1207" RELATED Gene-based [UniProtKB:Q9NZM1]
+synonym: "MYOF" RELATED Gene-based [UniProtKB:Q9NZM1]
+xref: UniProtKB:Q9NZM1
+is_a: PR:000010876 ! myoferlin
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000010876 ! myoferlin
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
@@ -487200,6 +487913,24 @@ is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000013666 ! E3 ubiquitin-protein ligase RAD18
 intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
 relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1890476 ! Rad18 (mouse)
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: PR:Q9QXK3
+name: coatomer subunit gamma-2 (mouse)
+namespace: protein
+def: "A coatomer subunit gamma-2 that is encoded in the genome of mouse." [OMA:Q9QXK3, PRO:DNx]
+comment: Category=organism-gene.
+synonym: "Copg2" RELATED Gene-based [UniProtKB:Q9QXK3]
+synonym: "gamma-2-coat protein (mouse)" EXACT [UniProtKB:Q9QXK3]
+synonym: "gamma-2-COP (mouse)" EXACT [UniProtKB:Q9QXK3]
+synonym: "mCOPG2" EXACT PRO-short-label [PRO:DNx]
+xref: UniProtKB:Q9QXK3
+is_a: PR:000005738 ! coatomer subunit gamma-2
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000005738 ! coatomer subunit gamma-2
+intersection_of: in_taxon NCBITaxon:10090 ! Mus musculus
+relationship: has_gene_template http://www.informatics.jax.org/marker/MGI:1858683 ! Copg2 (mouse)
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
@@ -491444,6 +492175,27 @@ intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
 [Term]
+id: PR:Q9UBF2
+name: coatomer subunit gamma-2 (human)
+namespace: protein
+def: "A coatomer subunit gamma-2 that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9UBF2]
+comment: Category=organism-gene.
+synonym: "COPG2" RELATED Gene-based [UniProtKB:Q9UBF2]
+synonym: "gamma-2-coat protein (human)" EXACT [UniProtKB:Q9UBF2]
+synonym: "gamma-2-COP (human)" EXACT [UniProtKB:Q9UBF2]
+synonym: "hCOPG2" EXACT PRO-short-label [PRO:DNx]
+xref: Reactome:R-HSA-6807747 "PR:Q9UBF2 located_in GO:0005829"
+xref: Reactome:R-HSA-6808751 "PR:Q9UBF2 located_in GO:0000139"
+xref: Reactome:R-HSA-6808753 "PR:Q9UBF2 located_in GO:0030133"
+xref: Reactome:R-HSA-6810962 "PR:Q9UBF2 located_in GO:0005789"
+xref: UniProtKB:Q9UBF2
+is_a: PR:000005738 ! coatomer subunit gamma-2
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000005738 ! coatomer subunit gamma-2
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
 id: PR:Q9UBG0
 name: C-type mannose receptor 2 (human)
 namespace: protein
@@ -492752,6 +493504,27 @@ xref: UniProtKB:Q9UF47
 is_a: PR:000029067 ! Homo sapiens protein
 is_a: PR:000031165 ! DnaJ homolog subfamily C member 5B
 intersection_of: PR:000031165 ! DnaJ homolog subfamily C member 5B
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:Q9UFN0
+name: protein NipSnap homolog 3A (human)
+namespace: protein
+def: "A protein NipSnap homolog 3A that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q9UFN0]
+comment: Category=organism-gene.
+synonym: "hNIPSNAP3A" EXACT PRO-short-label [PRO:DNx]
+synonym: "HSPC299" RELATED Gene-based [UniProtKB:Q9UFN0]
+synonym: "NIPSNAP3A" RELATED Gene-based [UniProtKB:Q9UFN0]
+synonym: "NipSnap3A (human)" EXACT [UniProtKB:Q9UFN0]
+synonym: "NIPSNAP4" RELATED Gene-based [UniProtKB:Q9UFN0]
+synonym: "protein NipSnap homolog 4 (human)" EXACT [UniProtKB:Q9UFN0]
+synonym: "target for Salmonella secreted protein C (human)" EXACT [UniProtKB:Q9UFN0]
+synonym: "TassC (human)" EXACT [UniProtKB:Q9UFN0]
+xref: UniProtKB:Q9UFN0
+is_a: PR:000011221 ! protein NipSnap homolog 3A
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000011221 ! protein NipSnap homolog 3A
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
@@ -514894,6 +515667,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:104724
+name: Fdxr (mouse)
+namespace: gene
+def: "A protein coding gene Fdxr in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:104726
 name: Cplx2 (mouse)
 namespace: gene
@@ -515006,6 +515788,15 @@ id: http://www.informatics.jax.org/marker/MGI:104757
 name: Ephb4 (mouse)
 namespace: gene
 def: "A protein coding gene Ephb4 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:104767
+name: Gpx4 (mouse)
+namespace: gene
+def: "A protein coding gene Gpx4 in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -522332,6 +523123,15 @@ id: http://www.informatics.jax.org/marker/MGI:1196294
 name: Fubp1 (mouse)
 namespace: gene
 def: "A protein coding gene Fubp1 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:1196314
+name: Dhrs1 (mouse)
+namespace: gene
+def: "A protein coding gene Dhrs1 in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -531499,6 +532299,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:1858683
+name: Copg2 (mouse)
+namespace: gene
+def: "A protein coding gene Copg2 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:1858730
 name: Vamp4 (mouse)
 namespace: gene
@@ -535036,6 +535845,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:1913786
+name: Nipsnap3b (mouse)
+namespace: gene
+def: "A protein coding gene Nipsnap3b in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:1913789
 name: Xpo5 (mouse)
 namespace: gene
@@ -537533,6 +538351,15 @@ id: http://www.informatics.jax.org/marker/MGI:1915003
 name: Eqtn (mouse)
 namespace: gene
 def: "A protein coding gene Eqtn in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:1915009
+name: Plgrkt (mouse)
+namespace: gene
+def: "A protein coding gene Plgrkt in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -542578,6 +543405,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:1919192
+name: Myof (mouse)
+namespace: gene
+def: "A protein coding gene Myof in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:1919193
 name: Tom1l1 (mouse)
 namespace: gene
@@ -543248,6 +544084,15 @@ id: http://www.informatics.jax.org/marker/MGI:1919752
 name: Cwf19l1 (mouse)
 namespace: gene
 def: "A protein coding gene Cwf19l1 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:1919762
+name: Sting1 (mouse)
+namespace: gene
+def: "A protein coding gene Sting1 in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -544328,6 +545173,15 @@ id: http://www.informatics.jax.org/marker/MGI:1921347
 name: Pop7 (mouse)
 namespace: gene
 def: "A protein coding gene Pop7 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:1921348
+name: Czib (mouse)
+namespace: gene
+def: "A protein coding gene Czib in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -557383,6 +558237,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:2444813
+name: Dglucy (mouse)
+namespace: gene
+def: "A protein coding gene Dglucy in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:2444818
 name: Micall2 (mouse)
 namespace: gene
@@ -559156,6 +560019,15 @@ is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
 
 [Term]
+id: http://www.informatics.jax.org/marker/MGI:2679256
+name: Fn3krp (mouse)
+namespace: gene
+def: "A protein coding gene Fn3krp in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
 id: http://www.informatics.jax.org/marker/MGI:2679259
 name: Lipk (mouse)
 namespace: gene
@@ -560564,6 +561436,15 @@ id: http://www.informatics.jax.org/marker/MGI:3040968
 name: Clec12a (mouse)
 namespace: gene
 def: "A protein coding gene Clec12a in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:3041174
+name: Iba57 (mouse)
+namespace: gene
+def: "A protein coding gene Iba57 in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -567881,6 +568762,15 @@ id: http://www.informatics.jax.org/marker/MGI:96623
 name: Itpr1 (mouse)
 namespace: gene
 def: "A protein coding gene Itpr1 in mouse." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:10090 ! Mus musculus
+
+[Term]
+id: http://www.informatics.jax.org/marker/MGI:96626
+name: Ivl (mouse)
+namespace: gene
+def: "A protein coding gene Ivl in mouse." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:10090 ! Mus musculus
@@ -580157,6 +581047,15 @@ id: http://www.ncbi.nlm.nih.gov/gene/768853
 name: ARPP19 (chicken)
 namespace: gene
 def: "A protein coding gene ARPP19 in chicken." [PRO:DNx]
+comment: Category=external.
+is_a: SO:0001217 ! protein_coding_gene
+relationship: in_taxon NCBITaxon:9031 ! Gallus gallus
+
+[Term]
+id: http://www.ncbi.nlm.nih.gov/gene/768990
+name: STING1 (chicken)
+namespace: gene
+def: "A protein coding gene STING1 in chicken." [PRO:DNx]
 comment: Category=external.
 is_a: SO:0001217 ! protein_coding_gene
 relationship: in_taxon NCBITaxon:9031 ! Gallus gallus
