@@ -1,12 +1,12 @@
 format-version: 1.2
-data-version: pr/obophenotype/releases/2026-12-15/pr_slim.owl
+data-version: pr/obophenotype/releases/2026-12-18/pr_slim.owl
 synonymtypedef: Gene-based ""
 synonymtypedef: PRO-proteoform-ftid ""
 synonymtypedef: PRO-proteoform-std ""
 synonymtypedef: PRO-short-label ""
 synonymtypedef: Reactome-displayName ""
 ontology: pr/obophenotype/pr_slim
-property_value: owl:versionInfo "2026-12-15" xsd:string
+property_value: owl:versionInfo "2026-12-18" xsd:string
 
 [Term]
 id: CHEBI:23367
@@ -79180,6 +79180,29 @@ synonym: "PSBG-8" EXACT []
 synonym: "PSG8" EXACT PRO-short-label [PRO:DNx]
 is_a: PR:000044782 ! pregnancy-specific beta-1-glycoprotein
 property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q9UQ74
+
+[Term]
+id: PR:000013356
+name: pregnancy-specific beta-1-glycoprotein 9
+namespace: protein
+def: "A pregnancy-specific beta-1-glycoprotein that is a translation product of the human PSG9 gene or a 1:1 ortholog thereof." [PRO:DNx]
+comment: Category=gene.
+synonym: "pregnancy-specific beta-1 glycoprotein B" EXACT []
+synonym: "pregnancy-specific beta-1-glycoprotein 11" RELATED []
+synonym: "pregnancy-specific glycoprotein 11" RELATED []
+synonym: "pregnancy-specific glycoprotein 7" BROAD [PRO:DNx]
+synonym: "pregnancy-specific glycoprotein 9" EXACT []
+synonym: "PS-beta-B" EXACT []
+synonym: "PS-beta-G-11" RELATED []
+synonym: "PS-beta-G-9" EXACT []
+synonym: "PS34" EXACT []
+synonym: "PSBG-11" RELATED []
+synonym: "PSBG-9" EXACT []
+synonym: "PSG11" RELATED Gene-based []
+synonym: "PSG7" RELATED []
+synonym: "PSG9" EXACT PRO-short-label [PRO:DNx]
+is_a: PR:000044782 ! pregnancy-specific beta-1-glycoprotein
+property_value: https://w3id.org/semapv/vocab/crossSpeciesExactMatch PR:Q00887
 
 [Term]
 id: PR:000013360
@@ -187702,6 +187725,23 @@ intersection_of: PR:Q99536 ! NADPH-dependent quinone oxidoreductase VAT1 (human)
 intersection_of: lacks_part PR:000021937 ! initiator methionine
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: lacks_part PR:000021937 ! initiator methionine
+
+[Term]
+id: PR:000062903
+name: pregnancy-specific beta-1-glycoprotein 9, signal peptide removed form (human)
+namespace: protein
+def: "A pregnancy-specific beta-1-glycoprotein 9 (human) that has had the signal peptide removed. Example: UniProtKB:Q00887-1, 35-426." [PRO:DNx, Reactome:R-HSA-8870756]
+comment: Category=organism-modification.
+synonym: "hPSG9/SigPep-" EXACT PRO-short-label [PRO:DNx]
+synonym: "PSG9" RELATED Reactome-displayName [PRO:DNx, Reactome:R-HSA-8870756]
+synonym: "UniProtKB:Q00887, 35-426" EXACT PRO-proteoform-std [PRO:DNx]
+synonym: "UniProtKB:Q00887-1, 35-426" NARROW PRO-proteoform-std [PRO:DNx]
+xref: Reactome:R-HSA-8870756 "PR:000062903 located_in GO:0005576"
+is_a: PR:Q00887 ! pregnancy-specific beta-1-glycoprotein 9 (human)
+intersection_of: PR:Q00887 ! pregnancy-specific beta-1-glycoprotein 9 (human)
+intersection_of: lacks_part SO:0000418 ! signal_peptide
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: lacks_part SO:0000418 ! signal_peptide
 
 [Term]
 id: PR:000062922
@@ -321552,6 +321592,34 @@ xref: UniProtKB:Q00872
 is_a: PR:000010803 ! myosin-binding protein C, slow-type
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000010803 ! myosin-binding protein C, slow-type
+intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
+relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
+
+[Term]
+id: PR:Q00887
+name: pregnancy-specific beta-1-glycoprotein 9 (human)
+namespace: protein
+def: "A pregnancy-specific beta-1-glycoprotein 9 that is encoded in the genome of human." [PRO:DNx, UniProtKB:Q00887]
+comment: Category=organism-gene.
+synonym: "hPSG9" EXACT PRO-short-label [PRO:DNx]
+synonym: "pregnancy-specific beta-1 glycoprotein B (human)" EXACT [UniProtKB:Q00887]
+synonym: "pregnancy-specific beta-1-glycoprotein 11 (human)" RELATED [UniProtKB:Q00887]
+synonym: "pregnancy-specific glycoprotein 11 (human)" BROAD [UniProtKB:Q00887]
+synonym: "pregnancy-specific glycoprotein 7 (human)" BROAD [UniProtKB:Q00887]
+synonym: "pregnancy-specific glycoprotein 9 (human)" BROAD [UniProtKB:Q00887]
+synonym: "PS-beta-B (human)" EXACT [UniProtKB:Q00887]
+synonym: "PS-beta-G-11 (human)" BROAD [UniProtKB:Q00887]
+synonym: "PS-beta-G-9 (human)" BROAD [UniProtKB:Q00887]
+synonym: "PS34 (human)" EXACT [UniProtKB:Q00887]
+synonym: "PSBG-11 (human)" BROAD [UniProtKB:Q00887]
+synonym: "PSBG-9 (human)" BROAD [UniProtKB:Q00887]
+synonym: "PSG11" RELATED Gene-based [UniProtKB:Q00887]
+synonym: "PSG7 (human)" EXACT [UniProtKB:Q00887]
+synonym: "PSG9" RELATED Gene-based [UniProtKB:Q00887]
+xref: UniProtKB:Q00887
+is_a: PR:000013356 ! pregnancy-specific beta-1-glycoprotein 9
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000013356 ! pregnancy-specific beta-1-glycoprotein 9
 intersection_of: in_taxon NCBITaxon:9606 ! Homo sapiens
 relationship: in_taxon NCBITaxon:9606 ! Homo sapiens
 
